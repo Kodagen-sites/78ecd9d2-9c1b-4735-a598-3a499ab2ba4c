@@ -1,0 +1,5 @@
+Extremely slow, mood-forward ambient motion over 8 seconds, designed to LOOP CLEANLY (end frame visually near-identical to start frame so an autoplay HTML loop has minimal jump). No narrative action, no camera travel — only gentle atmospheric life.
+Beat 1 (0-3s): sheer linen curtains breathe softly in an unseen draft; dust motes drift slowly through the window light beams; candle flame sways gently.
+Beat 2 (3-6s): a thin ribbon of candle smoke curls upward and dissipates; daylight warms by a barely perceptible fraction; haze rises slightly.
+Beat 3 (6-8s): everything eases back toward the opening state — curtains settle, light returns to its starting warmth — so the final frame matches the first for a seamless loop.
+Pace: very slow, meditative, spa-calm, maximum patience. No camera shake, no zoom, no cuts, no people. Cinematic 24fps feel. Color grade held constant: warm cream highlights, sage mid-tones, soft clay accents, deep forest shadows.

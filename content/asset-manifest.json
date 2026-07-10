@@ -1,0 +1,28 @@
+{
+  "bucket": "site-assets",
+  "projectId": "78ecd9d2-9c1b-4735-a598-3a499ab2ba4c",
+  "ref": "",
+  "images": {
+    "section-hero": "https://images.unsplash.com/photo-1759214630580-7b2e97e2c29b?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHxzZXJlbmUlMjBzcGElMjB0cmVhdG1lbnQlMjByb29tJTIwc29mdCUyMG5hdHVyYWwlMjBsaWdodHxlbnwxfDB8fHwxNzgzNjYzNjkxfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-about": "https://images.unsplash.com/photo-1617597193786-a3afcf869f23?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHxjYWxtJTIwd2VsbG5lc3MlMjBzdHVkaW8lMjBpbnRlcmlvciUyMHdhcm0lMjBsaW5lbnxlbnwxfDB8fHwxNzgzNjYzNjkxfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-physiotherapy": "https://images.unsplash.com/photo-1668422550558-e80c50bb5075?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw4fHxwaHlzaW90aGVyYXB5JTIwc3RyZXRjaGluZyUyMHJlY292ZXJ5JTIwY2FsbSUyMHN0dWRpb3xlbnwxfDB8fHwxNzgzNjYzNjkxfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-mockup": "https://images.unsplash.com/photo-1633526543913-d30e3c230d1f?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHxtYXNzYWdlJTIwdGhlcmFweSUyMGhhbmRzJTIwcmVsYXhhdGlvbiUyMHNwYXxlbnwxfDB8fHwxNzgzNjYzNjkxfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-massage-therapy": "https://images.unsplash.com/photo-1636714560735-9f84a7c06d16?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxtYXNzYWdlJTIwdGhlcmFweSUyMGxpbmVuJTIwdGFibGUlMjBjYW5kbGV8ZW58MXwwfHx8MTc4MzY2MzY5MXww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-wellness-consultations": "https://images.unsplash.com/photo-1669016948229-a04f1929fca6?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHx3ZWxsbmVzcyUyMGNvbnN1bHRhdGlvbiUyMGhlcmJhbCUyMHRlYSUyMGNhbG18ZW58MXwwfHx8MTc4MzY2MzY5Mnww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-1": "https://images.unsplash.com/photo-1655806258771-039f8bc45d64?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw5fHxzcGElMjBzdG9uZXMlMjB3YXRlciUyMHJlZmxlY3Rpb24lMjBtaW5pbWFsfGVufDF8MHx8fDE3ODM2NjM2OTJ8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-4": "https://images.unsplash.com/photo-1577344718665-3e7c0c1ecf6b?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwyfHx5b2dhJTIwbWVkaXRhdGlvbiUyMGNhbG0lMjBuYXR1cmFsJTIwbGlnaHR8ZW58MXwwfHx8MTc4MzY2MzY5Mnww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-3": "https://images.unsplash.com/photo-1640095889747-2090ee12fa7d?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHxjYW5kbGUlMjBzb2Z0JTIwbGlnaHQlMjB3ZWxsbmVzcyUyMGFtYmllbmNlfGVufDF8MXx8fDE3ODM2NjM2OTJ8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-2": "https://images.unsplash.com/photo-1627435601993-29a3fb48dd44?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8ZXVjYWx5cHR1cyUyMHN0ZWFtJTIwdG93ZWwlMjBzcGElMjBkZXRhaWx8ZW58MXwxfHx8MTc4MzY2MzY5Mnww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "contact-side": "https://images.unsplash.com/photo-1621864534493-2de9f7372276?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw1fHxzcGElMjByZWNlcHRpb24lMjBwbGFudHMlMjB3YXJtJTIwZGF5bGlnaHQlMjBsYWdvc3xlbnwxfDF8fHwxNzgzNjYzNjkzfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-6": "https://images.unsplash.com/photo-1654921744076-25abbe47b465?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxyZWNlcHRpb24lMjBjYWxtJTIwc3BhJTIwaW50ZXJpb3IlMjB3b29kfGVufDF8MXx8fDE3ODM2NjM2OTN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "about-story": "https://images.unsplash.com/photo-1728497872607-fa0b98a3eb79?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHx0aGVyYXBpc3QlMjBoYW5kcyUyMHdhcm0lMjB3ZWxsbmVzcyUyMGNhcmV8ZW58MXwwfHx8MTc4MzY2MzY5M3ww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-5": "https://images.unsplash.com/photo-1532092367580-3bd5bc78dd9d?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwzfHxoZXJiYWwlMjB3ZWxsbmVzcyUyMGJvdGFuaWNhbHMlMjBmbGF0bGF5fGVufDF8MHx8fDE3ODM2NjM2OTN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "scene-1-start": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/78ecd9d2-9c1b-4735-a598-3a499ab2ba4c/images/scene-1-start.png",
+    "scene-1-end": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/78ecd9d2-9c1b-4735-a598-3a499ab2ba4c/images/scene-1-end.png"
+  },
+  "videos": {
+    "scene-1": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/78ecd9d2-9c1b-4735-a598-3a499ab2ba4c/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "updatedAt": "2026-07-10T06:10:36.878Z"
+}

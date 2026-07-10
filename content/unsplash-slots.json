@@ -1,0 +1,16 @@
+[
+  { "slot": "section-hero", "keyword": "serene spa treatment room soft natural light", "orientation": "landscape" },
+  { "slot": "section-about", "keyword": "calm wellness studio interior warm linen", "orientation": "landscape" },
+  { "slot": "section-mockup", "keyword": "massage therapy hands relaxation spa", "orientation": "landscape" },
+  { "slot": "service-massage-therapy", "keyword": "massage therapy linen table candle", "orientation": "landscape" },
+  { "slot": "service-physiotherapy", "keyword": "physiotherapy stretching recovery calm studio", "orientation": "landscape" },
+  { "slot": "service-wellness-consultations", "keyword": "wellness consultation herbal tea calm", "orientation": "landscape" },
+  { "slot": "gallery-1", "keyword": "spa stones water reflection minimal", "orientation": "landscape" },
+  { "slot": "gallery-2", "keyword": "eucalyptus steam towel spa detail", "orientation": "portrait" },
+  { "slot": "gallery-3", "keyword": "candle soft light wellness ambience", "orientation": "portrait" },
+  { "slot": "gallery-4", "keyword": "yoga meditation calm natural light", "orientation": "landscape" },
+  { "slot": "gallery-5", "keyword": "herbal wellness botanicals flatlay", "orientation": "landscape" },
+  { "slot": "gallery-6", "keyword": "reception calm spa interior wood", "orientation": "portrait" },
+  { "slot": "about-story", "keyword": "therapist hands warm wellness care", "orientation": "landscape" },
+  { "slot": "contact-side", "keyword": "spa reception plants warm daylight lagos", "orientation": "portrait" }
+]

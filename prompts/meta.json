@@ -1,0 +1,23 @@
+{
+  "company": "Serene Wellness Clinic",
+  "industry": "spa",
+  "archetype": "G",
+  "gRenderMode": "loop",
+  "styleId": "S3",
+  "styleName": "Soft Pastel Wellness",
+  "voiceFamily": "V3",
+  "palette": {
+    "primary": "#7A8B6F",
+    "primaryName": "sage green",
+    "accent": "#C08A5E",
+    "accentName": "soft clay",
+    "bg": "#F4EFE7",
+    "bgName": "warm cream",
+    "deep": "#2E3A2E",
+    "deepName": "deep forest",
+    "text": "#2D2A24"
+  },
+  "grade": "soft natural spa grade — warm cream highlights, sage-green mid-tones, soft clay accents, deep forest shadows, no cold blue, no clinical fluorescent",
+  "scenes": 1,
+  "loop": true
+}
